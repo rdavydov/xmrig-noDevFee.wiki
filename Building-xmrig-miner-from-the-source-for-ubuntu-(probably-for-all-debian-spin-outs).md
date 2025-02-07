@@ -39,4 +39,4 @@ to install CUDA.
 2. mkdir xmrig-cuda/build && cd xmrig-cuda/build
 3. cmake .. -DCUDA_LIB=/usr/local/cuda/lib64/stubs/libcuda.so -DCUDA_TOOLKIT_ROOT_DIR=/usr/local/cuda
 4. make -j$(nproc)
-![xmrig-logo](https://github.com/user-attachments/assets/1156124e-54f4-4dcf-a8fb-45fbfa3838f3)
+
